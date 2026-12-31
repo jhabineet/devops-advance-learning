@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+
+app/web/.env
+app/web/.env.*
+!app/web/.env.example
